@@ -1,0 +1,11 @@
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  background: transparent !important;
+  overflow: hidden;
+  user-select: none;
+}
